@@ -1,0 +1,54 @@
+[
+  {
+    "type": "impl",
+    "name": "Block_Counter",
+    "interface_name": "counter_dapp::IBlock_Counter"
+  },
+  {
+    "type": "interface",
+    "name": "counter_dapp::IBlock_Counter",
+    "items": [
+      {
+        "type": "function",
+        "name": "increase_counter",
+        "inputs": [
+          {
+            "name": "value",
+            "type": "core::integer::u128"
+          }
+        ],
+        "outputs": [],
+        "state_mutability": "external"
+      },
+      {
+        "type": "function",
+        "name": "decrease_counter",
+        "inputs": [
+          {
+            "name": "value",
+            "type": "core::integer::u128"
+          }
+        ],
+        "outputs": [],
+        "state_mutability": "external"
+      },
+      {
+        "type": "function",
+        "name": "get_counter",
+        "inputs": [],
+        "outputs": [
+          {
+            "type": "core::integer::u128"
+          }
+        ],
+        "state_mutability": "view"
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "counter_dapp::block_counter::Event",
+    "kind": "enum",
+    "variants": []
+  }
+]

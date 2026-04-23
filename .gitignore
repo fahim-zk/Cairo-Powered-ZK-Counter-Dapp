@@ -1,0 +1,28 @@
+# --- STARKNET & FOUNDRY ---
+target/
+.snfoundry_cache/
+snfoundry_trace/
+coverage/
+profile/
+Scarb.lock
+nodes/
+deployment.json
+*.casm.json
+*.sierra.json
+
+# --- WEB / NEXT.JS ---
+.next/
+out/
+build/
+# This catches node_modules in both root and subfolders
+node_modules/
+
+# --- SECRETS & KEYS ---
+.env
+.env*
+*.pem
+*.key
+
+# --- SYSTEM ---
+.DS_Store
+Thumbs.db
